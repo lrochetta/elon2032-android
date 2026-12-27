@@ -4,7 +4,7 @@
 
 Tracez des pistes, bâtissez une ville sur Mars, et gardez les lumières allumées jusqu’au matin.
 
-**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/ELON-2032.apk)** · version 2.0.0 du 27 décembre 2026 · 3 Mo · Android 8 ou plus récent
+**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/ELON-2032.apk)** · version 2.1.0 du 27 décembre 2026 · 3 Mo · Android 8 ou plus récent
 
 [Essayer sur iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Elon2032.swiftpm.zip) · [Nouveautés et empreintes](https://github.com/lrochetta/elon2032-android/releases/latest)
 
@@ -23,7 +23,7 @@ Tout le jeu est dans l’application : il se joue sans réseau, sans compte et s
 2. Android demande si votre navigateur peut installer des applications : acceptez. Il peut aussi prévenir qu’il ne connaît pas celle-ci, car elle n’est pas dans le Play Store.
 3. Ouvrez « ELON 2032 ».
 
-**Mettre à jour.** Installez la nouvelle version par-dessus l’ancienne : vos parties restent. Désinstaller le jeu les efface. Pour les garder ailleurs, ouvrez Sauvegardes, puis Exporter.
+**Mettre à jour.** Installez la nouvelle version par-dessus l’ancienne : vos parties restent. Désinstaller le jeu les efface. Pour les garder ailleurs, voyez « Mettre ses parties à l’abri », plus bas.
 
 Quand il y a du réseau, l’application lit [version.json](version.json) sur cette page pour savoir si sa version peut encore jouer. Elle ne demande rien d’autre.
 
@@ -43,9 +43,13 @@ L’iPad fabrique lui-même l’application à partir de ce dossier. C’est un 
 
 À la fin d’une nuit, le jeu prépare un message. Qui le reçoit le copie en entier, ouvre « Nuit du jour » ou « Sept nuits », touche « J’ai reçu un défi » et l’y colle.
 
-## Emporter une partie
+## Mettre ses parties à l’abri
 
-Sauvegardes, puis Exporter, donne un fichier. Sur l’autre appareil : Sauvegardes, puis Importer un fichier. C’est aussi le chemin d’une partie commencée sur le site vers l’application.
+**Les emmener ailleurs.** Sauvegardes, puis « Tout emporter », donne un seul fichier. Sur l’autre appareil : Sauvegardes, « Importer un fichier », puis « Tout reprendre ». Il faut y avoir la version 2.1.0 ou une plus récente : mettez d’abord le jeu à jour. C’est aussi le chemin des parties commencées sur le site vers l’application. « Exporter », à côté d’une partie, emporte celle-là, avec votre ciel, votre carnet, vos records, vos défis reçus et votre signature.
+
+**La copie de secours, sur Android.** Sauvegardes, puis « Choisir l’endroit » : un dossier du téléphone, ou celui de Drive, Dropbox ou Nextcloud s’il est installé. Le jeu y réécrit le même fichier à chaque pause et dit quand il l’a fait. Ensuite, c’est Drive ou Dropbox qui l’envoie, quand il le décide. Prenez un fichier par appareil : si le jeu voit dans le sien les parties d’un autre, il n’y touche plus et le dit.
+
+**Désinstaller, changer de téléphone.** Sur le nouveau, « Choisir l’endroit » crée un autre fichier. Pour retrouver vos parties : « Importer un fichier », et choisissez l’ancien.
 
 ## Vérifier le fichier
 
@@ -55,6 +59,6 @@ Chaque version donne l’empreinte SHA-256 de ses deux fichiers. L’APK est sig
 
 ## Où en est l’essai
 
-Le 27 décembre 2026, les deux paquets ont été joués sans réseau, dans un navigateur d’ordinateur réglé comme celui d’une application. Ils n’ont encore tourné ni sur un téléphone, ni sur un iPad.
+Le 27 décembre 2026, les deux paquets ont été joués sans réseau, dans un navigateur d’ordinateur réglé comme celui d’une application. Ils n’ont encore tourné ni sur un téléphone, ni sur un iPad. La copie de secours n’a été essayée avec aucun vrai dossier de Drive, Dropbox ou Nextcloud.
 
 Le jeu n’est ni fait ni approuvé par les personnes et les marques dont il parle. © 2026 Melachim Game Studio Bahia, tous droits réservés.
