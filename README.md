@@ -4,7 +4,7 @@
 
 Tracez des pistes, bâtissez une ville sur Mars, et gardez les lumières allumées jusqu’au matin.
 
-**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/ELON-2032.apk)** · version 2.1.0 du 27 décembre 2026 · 3 Mo · Android 8 ou plus récent
+**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/ELON-2032.apk)** · version 2.1.1 du 28 décembre 2026 · 3 Mo · Android 8 ou plus récent
 
 [Essayer sur iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Elon2032.swiftpm.zip) · [Nouveautés et empreintes](https://github.com/lrochetta/elon2032-android/releases/latest)
 
