@@ -9,7 +9,7 @@
 
 Lay tracks, build a town on Mars, and keep the lights on until morning.
 
-**[Download for Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.3.0 · 4 MB · Android 8 or later
+**[Download for Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.0 · 4 MB · Android 8 or later
 
 [Try it on iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Mars2032.swiftpm.zip) · [What’s new, and checksums](https://github.com/lrochetta/elon2032-android/releases/latest)
 
@@ -80,7 +80,7 @@ The game is neither made nor approved by the people and brands it talks about. �
 
 Tracez des pistes, bâtissez une ville sur Mars, et gardez les lumières allumées jusqu’au matin.
 
-**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.3.0 · 4 Mo · Android 8 ou plus récent
+**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.0 · 4 Mo · Android 8 ou plus récent
 
 [Essayer sur iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Mars2032.swiftpm.zip) · [Nouveautés et empreintes](https://github.com/lrochetta/elon2032-android/releases/latest)
 
