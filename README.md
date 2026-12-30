@@ -9,7 +9,7 @@
 
 Lay tracks, build a town on Mars, and keep the lights on until morning.
 
-**[Download for Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.0 · 4 MB · Android 8 or later
+**[Download for Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.1 · 4 MB · Android 8 or later
 
 [Try it on iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Mars2032.swiftpm.zip) · [What’s new, and checksums](https://github.com/lrochetta/elon2032-android/releases/latest)
 
@@ -20,14 +20,14 @@ Lay tracks, build a town on Mars, and keep the lights on until morning.
 | **Night of the Day** | One town, one night, the same for everyone. Two minutes, then somebody to challenge |
 | **Seven Nights** | Hold for a week |
 
-The whole game is in the app: it plays without a network, without an account and without ads. Your games stay on the device, encrypted.
+The whole game is in the app: it plays without a network, without an account and without ads. Your games stay on the device, encrypted: see [Privacy](PRIVACY.md).
 
 **Thirteen languages**: English, French, Brazilian Portuguese, Spanish, German, Dutch, Russian, Arabic, Hebrew, Chinese, Thai, Vietnamese and Khmer. The game opens in the language of your device; “Options”, then “Language”, picks another one. It is written in French. The other languages were translated and reread by AI, and no native speaker has checked them yet: if a sentence sounds wrong, [tell us](https://github.com/lrochetta/elon2032-android/issues).
 
 ### Install on Android
 
 1. Tap “Download for Android” on your phone, then open the file.
-2. Android asks whether your browser may install apps: accept. It may also warn you that it does not know this one, because it is not in the Play Store.
+2. Android asks whether your browser may install apps: accept. It may also warn you that it does not know this one, because it does not come from the Play Store.
 3. Open “MARS 2032”.
 
 The game was called ELON 2032 until version 2.1.3. It is the same app: the new one installs over the old one and keeps your games.
@@ -54,7 +54,7 @@ At the end of a night, the game prepares a picture and a message, and hands both
 
 ### Show your town
 
-In the pause, “Share my colony”: a picture of the town, its name and its figures, in three shapes. “Save picture” puts it among your photos.
+In the pause, “Share my colony”: a picture of the town, its name and its figures, in three shapes. “Save picture” asks where to put it: a folder on Android, your photos or Files on an iPad.
 
 ### Keep your games safe
 
@@ -80,7 +80,7 @@ The game is neither made nor approved by the people and brands it talks about. �
 
 Tracez des pistes, bâtissez une ville sur Mars, et gardez les lumières allumées jusqu’au matin.
 
-**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.0 · 4 Mo · Android 8 ou plus récent
+**[Télécharger pour Android](https://github.com/lrochetta/elon2032-android/releases/latest/download/MARS-2032.apk)** · version 2.4.1 · 4 Mo · Android 8 ou plus récent
 
 [Essayer sur iPad](https://github.com/lrochetta/elon2032-android/releases/latest/download/Mars2032.swiftpm.zip) · [Nouveautés et empreintes](https://github.com/lrochetta/elon2032-android/releases/latest)
 
@@ -91,14 +91,14 @@ Tracez des pistes, bâtissez une ville sur Mars, et gardez les lumières allumé
 | **Nuit du jour** | Une ville, une nuit, la même pour tout le monde. Deux minutes, puis quelqu’un à défier |
 | **Sept nuits** | Tenir une semaine |
 
-Tout le jeu est dans l’application : il se joue sans réseau, sans compte et sans publicité. Vos parties restent sur l’appareil, chiffrées.
+Tout le jeu est dans l’application : il se joue sans réseau, sans compte et sans publicité. Vos parties restent sur l’appareil, chiffrées : voyez la page [Vie privée](PRIVACY.md#français).
 
 **Treize langues** : anglais, français, portugais du Brésil, espagnol, allemand, néerlandais, russe, arabe, hébreu, chinois, thaï, vietnamien et khmer. Le jeu s’ouvre dans celle de votre appareil ; « Options », puis « Langue », en choisit une autre. Il est écrit en français. Les autres langues sont traduites et relues par des IA, et personne dont c’est la langue ne les a encore vérifiées : si une phrase sonne faux, [dites-le](https://github.com/lrochetta/elon2032-android/issues).
 
 ### Installer sur Android
 
 1. Touchez « Télécharger pour Android » sur votre téléphone, puis ouvrez le fichier reçu.
-2. Android demande si votre navigateur peut installer des applications : acceptez. Il peut aussi prévenir qu’il ne connaît pas celle-ci, car elle n’est pas dans le Play Store.
+2. Android demande si votre navigateur peut installer des applications : acceptez. Il peut aussi prévenir qu’il ne connaît pas celle-ci, car elle ne vient pas du Play Store.
 3. Ouvrez « MARS 2032 ».
 
 Le jeu s’appelait ELON 2032 jusqu’à la version 2.1.3. C’est la même application : la nouvelle s’installe par-dessus l’ancienne et garde vos parties.
@@ -125,7 +125,7 @@ L’iPad fabrique lui-même l’application à partir de ce dossier. C’est un 
 
 ### Montrer sa ville
 
-Dans la pause, « Publier ma colonie » : une image de la ville, son nom et ses chiffres, en trois formats. « Garder l’image » la met dans vos photos.
+Dans la pause, « Publier ma colonie » : une image de la ville, son nom et ses chiffres, en trois formats. « Garder l’image » demande où la mettre : un dossier sur Android, vos photos ou Fichiers sur un iPad.
 
 ### Mettre ses parties à l’abri
 
